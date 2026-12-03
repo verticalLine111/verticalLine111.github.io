@@ -1,13 +1,13 @@
 {
-  "version": "0.9.40",
+  "version": "0.9.43",
   "files": [
     {
-      "url": "https://github.com/verticalLine111/verticalLine111.github.io/releases/download/tuik-v0.9.40/Tuik-Windows-Setup.exe",
-      "sha512": "HBxy1iWbnBTjPJi07vdn1ii1dNQiQhxdPHUThD4OkzbkVWqafFaBecw0lZAU/1MXzGUYtbg02CgPd6No1EK6MQ==",
-      "size": 132959493
+      "url": "https://github.com/verticalLine111/verticalLine111.github.io/releases/download/tuik-v0.9.43/Tuik-Windows-Setup.exe",
+      "sha512": "ibiJGUxLt2IxiwU7mRZaN0/jccdzflbjoehxUrNvIJOeOG3hQEsSxpS23VeTUAARuYy+fjxKiwLHHuOjhnZ0Dw==",
+      "size": 132960717
     }
   ],
-  "path": "https://github.com/verticalLine111/verticalLine111.github.io/releases/download/tuik-v0.9.40/Tuik-Windows-Setup.exe",
-  "sha512": "HBxy1iWbnBTjPJi07vdn1ii1dNQiQhxdPHUThD4OkzbkVWqafFaBecw0lZAU/1MXzGUYtbg02CgPd6No1EK6MQ==",
-  "releaseDate": "2026-11-30T13:14:17.077727+00:00"
+  "path": "https://github.com/verticalLine111/verticalLine111.github.io/releases/download/tuik-v0.9.43/Tuik-Windows-Setup.exe",
+  "sha512": "ibiJGUxLt2IxiwU7mRZaN0/jccdzflbjoehxUrNvIJOeOG3hQEsSxpS23VeTUAARuYy+fjxKiwLHHuOjhnZ0Dw==",
+  "releaseDate": "2026-12-03T07:38:43.005840+00:00"
 }
