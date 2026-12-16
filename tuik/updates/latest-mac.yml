@@ -1,13 +1,13 @@
 {
-  "version": "0.9.48",
+  "version": "0.9.49",
   "files": [
     {
-      "url": "https://github.com/verticalLine111/verticalLine111.github.io/releases/download/tuik-v0.9.48/Tuik-macOS-update.zip",
-      "sha512": "UOAkIPVVmXMb46q9jAdYHYGJovboC+npK9aNj91UGyUGzKwhTi4EYyYNELAN/hURA2n4BWLt9rK9pZhxKRRQFQ==",
-      "size": 255343102
+      "url": "https://github.com/verticalLine111/verticalLine111.github.io/releases/download/tuik-v0.9.49/Tuik-macOS-update.zip",
+      "sha512": "DdOD0y4nKlTyVIRJcst0TF00PzRm0+/Q4ztS75qr2XGAXcRB288Q0/Inii0FXCmIfAjr+oygvlRbz+TJiq5GGA==",
+      "size": 255442800
     }
   ],
-  "path": "https://github.com/verticalLine111/verticalLine111.github.io/releases/download/tuik-v0.9.48/Tuik-macOS-update.zip",
-  "sha512": "UOAkIPVVmXMb46q9jAdYHYGJovboC+npK9aNj91UGyUGzKwhTi4EYyYNELAN/hURA2n4BWLt9rK9pZhxKRRQFQ==",
-  "releaseDate": "2026-12-16T06:09:04.989670+00:00"
+  "path": "https://github.com/verticalLine111/verticalLine111.github.io/releases/download/tuik-v0.9.49/Tuik-macOS-update.zip",
+  "sha512": "DdOD0y4nKlTyVIRJcst0TF00PzRm0+/Q4ztS75qr2XGAXcRB288Q0/Inii0FXCmIfAjr+oygvlRbz+TJiq5GGA==",
+  "releaseDate": "2026-12-16T09:52:06.719081+00:00"
 }
