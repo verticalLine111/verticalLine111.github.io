@@ -1,8 +1,8 @@
 {
   "platform": "android",
-  "version": "0.9.49",
-  "versionCode": 49,
-  "url": "https://github.com/verticalLine111/verticalLine111.github.io/releases/download/tuik-v0.9.49/Tuik-android-debug.apk",
-  "sha256": "d5e4b62c49c32ba9c5e78a5c897942e0286f00d5a5aba4955e9d3d64a6dbc19f",
-  "size": 41812106
+  "version": "0.9.50",
+  "versionCode": 50,
+  "url": "https://github.com/verticalLine111/verticalLine111.github.io/releases/download/tuik-v0.9.50/Tuik-android-debug.apk",
+  "sha256": "a7b177fe6e0e04a78f268f2e3b8fa9700ed5916a579b2e52836f85ecca285013",
+  "size": 41910410
 }
